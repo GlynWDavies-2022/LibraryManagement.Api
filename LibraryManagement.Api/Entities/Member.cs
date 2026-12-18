@@ -16,4 +16,6 @@ public class Member
     // Links this member to an ApplicationUser
 
     public required string UserId { get; set; } 
+
+    // There is no navigation property. ApplicationUser is a security entity on a different level
 }

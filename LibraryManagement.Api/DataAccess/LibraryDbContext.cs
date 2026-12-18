@@ -23,12 +23,17 @@ public class LibraryDbContext : IdentityDbContext<ApplicationUser>
     {
         base.OnModelCreating(builder);
 
+        // We need to tell EF Core about this relationship manually because
+        // we don't have a navigation property in the Member entity
+
         builder
             .Entity<Member>()
             .HasOne<ApplicationUser>()
             .WithOne()
             .HasForeignKey<Member>(member => member.UserId);
 
+        // These don't go into DataSeeder. They need to be created for any database
+        
         builder
             .Entity<IdentityRole>()
             .HasData(

@@ -6,6 +6,11 @@ namespace LibraryManagement.Api.DataAccess;
 
 public static class DataSeeder
 {
+    // ---------------------------------------------------------------------------------------------------------------------
+    // Data to help us test the API during development.
+    // It should not make it to other environments.
+    // ---------------------------------------------------------------------------------------------------------------------
+
     public static async Task SeedAsync(IServiceProvider serviceProvider)
     {
         using var scope = serviceProvider.CreateScope();
