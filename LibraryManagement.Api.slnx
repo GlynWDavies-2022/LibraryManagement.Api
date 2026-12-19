@@ -2,4 +2,5 @@
   <Project Path="LibraryManagement.Api/LibraryManagement.Api.csproj" />
   <Project Path="LibraryManagement.IntegrationTests/LibraryManagement.IntegrationTests.csproj" />
   <Project Path="LibraryManagement.UnitTests/LibraryManagement.UnitTests.csproj" Id="efb3f817-7783-437f-a076-3fb1a61d3ac0" />
+  <Project Path="SecretGenerator/SecretGenerator.csproj" Id="5af789c9-c57b-428e-b10f-93ee3c7f68a9" />
 </Solution>
